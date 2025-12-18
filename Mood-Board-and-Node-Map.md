@@ -7,3 +7,4 @@ Since Lyra uses three control points, I had to have two points on one of the sid
 
 # Mood Board
 <img width="1302" height="690" alt="image" src="https://github.com/user-attachments/assets/11fc3743-9e53-401b-82f3-252530a7962d" />
+The main theme I decided on was 'Candyland'. I mainly took inspiration from art on Pinterest, but also from the Pyroland items from Team Fortress 2. These items make the game look colourful and cute, which I felt was fitting for my theme. For the temple at the central control point, I tried to imitate the style of Indonesian temples, specifically the Candi Arjuna.
